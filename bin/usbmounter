@@ -1,3 +1,9 @@
+#!/bin/sh
+if [ ! -d /mnt/usb ]; then
+    sudo mkdir -p /mnt/usb
+fi
+
+# TODO: make this a system dialogue maybe?
 lsblk
 sudo mount -o uid=$(id -u),gid=$(id -g) /dev/sda1 /mnt/usb
 sudo umount /mnt/usb
