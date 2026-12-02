@@ -54,7 +54,8 @@
     (setq-local evil-normal-state-cursor (list nil))
     (when (and (eq system-type 'darwin)
                (boundp 'mac-mouse-wheel-smooth-scroll))
-      (setq-local mac-mouse-wheel-smooth-scroll nil))))
+      (setq-local mac-mouse-wheel-smooth-scroll nil))
+    (pdf-view-roll-minor-mode 1)))
 
 (use-package jinx
   :hook (text-mode . jinx-mode)

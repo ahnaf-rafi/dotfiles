@@ -2342,7 +2342,8 @@ As always, let's give the file a header.
     (setq-local evil-normal-state-cursor (list nil))
     (when (and (eq system-type 'darwin)
                (boundp 'mac-mouse-wheel-smooth-scroll))
-      (setq-local mac-mouse-wheel-smooth-scroll nil))))
+      (setq-local mac-mouse-wheel-smooth-scroll nil))
+    (pdf-view-roll-minor-mode 1)))
 #+end_src
 
 ** TODO ~jinx~ for spelling
@@ -2914,6 +2915,7 @@ This is required in ~init.el~ using the following code block.
                      ("eg"            current-indentation)
                      ("proof"         current-indentation)
                      ("problem"       current-indentation)
+                     ("solution"      current-indentation)
                      ("itemize"       ar/LaTeX-indent-item)
                      ("enumerate"     ar/LaTeX-indent-item)
                      ("description"   ar/LaTeX-indent-item)))

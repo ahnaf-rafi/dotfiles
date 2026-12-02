@@ -1,0 +1,9 @@
+#!/bin/sh
+case "$2" in
+    up|connectivity-change)
+        TZ=$(curl -s --max-time 5 https://ipapi.co/timezone)
+        if [ -n "$TZ" ] && [ -f "/usr/share/zoneinfo/$TZ" ]; then
+            timedatectl set-timezone "$TZ"
+        fi
+        ;;
+esac

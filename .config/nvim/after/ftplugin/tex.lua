@@ -37,11 +37,12 @@ vim.keymap.set('i', '<M-CR>', '<cr>\\item<esc>V=$a ', opts)
 vim.keymap.set('i', "<M-'>", '\\', opts)
 vim.keymap.set('i', "<C-s>", '\\', opts)
 
+-- Compile
+vim.keymap.set(
+  "n", "<localleader>a", ":<c-u>update<cr>:VimtexCompileSS<cr>", opts
+)
+
 opts.expr = true
 vim.keymap.set("i", "(", smartpair("(", ")", { skip_before = "lr%s*$" }), opts)
 vim.keymap.set("i", "[", smartpair("[", "]", { skip_before = "lr%s*$" }), opts)
 vim.keymap.set("i", "{", smartpair("{", "}", { skip_before = "lr%s*$" }), opts)
-
--- vim.keymap.set(
---   "n", "<localleader>a", ":<c-u>update<cr>:VimtexCompileSS<cr>", opts
--- )

@@ -7,7 +7,7 @@ alias ls='ls --color=auto'
 alias e=$EDITOR
 alias v=$VISUAL
 
-alias fcd='cd $(fd --type directory | fzf)'
+alias fcd='cd $(fd -H -t directory | fzf)'
 
 alias julia='julia --project=@.'
 

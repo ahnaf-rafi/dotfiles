@@ -33,6 +33,12 @@ output "Dell Inc. DELL S2725DSM 72GYFD4" {
   alias $NIGEL_R
 }
 
+profile leonard-hdmi {
+  output $LEONARD enable position 0,0
+  output HDMI-A-1 enable position 1920,0
+  exec wl-present mirror eDP-1 --fullscreen-output HDMI-A-1 --fullscreen
+}
+
 profile laptop {
   output $LEONARD enable position 0,0
 }

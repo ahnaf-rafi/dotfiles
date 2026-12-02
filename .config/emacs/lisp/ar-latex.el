@@ -256,6 +256,7 @@
                      ("eg"            current-indentation)
                      ("proof"         current-indentation)
                      ("problem"       current-indentation)
+                     ("solution"      current-indentation)
                      ("itemize"       ar/LaTeX-indent-item)
                      ("enumerate"     ar/LaTeX-indent-item)
                      ("description"   ar/LaTeX-indent-item)))
