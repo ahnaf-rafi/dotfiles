@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-outfile="${1:-./my_screenshot.png}"
+outfile="${1:-./$(date +'%Y%m%d_%H%M%S')_glurp.png}"
 
 grim -g "$(slurp)" "$outfile"
 
