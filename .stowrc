@@ -4,9 +4,11 @@
 --ignore=^\.DS_Store$
 --ignore=^\.gitignore$
 --ignore=^LICENSE$
---ignore=^README\.org$
---ignore=^setup-instructions\.org$
+--ignore=^README\.(org|md)$
+--ignore=^setup-instructions.*\.org$
 --ignore=^setup-desktop\.sh$
+--ignore=^emacs-to-vim-nvim-decouple\.md$
+--ignore=^etc$
 --ignore=^.*\.zip$
 --ignore=^\.config/emacs/ar-emacs\.org$
 --ignore=^\.config/emacs/.*\.org$

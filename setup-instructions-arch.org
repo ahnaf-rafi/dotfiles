@@ -361,6 +361,7 @@ select_arch_packages() {
         texlive-meta
         biber
         texlab
+        pandoc-cli
         man-db
         man-pages
         texinfo
