@@ -149,7 +149,8 @@ sudo dnf5 install -y \
      NetworkManager-bluetooth bluez blueman \
      pipewire wireplumber pipewire-alsa pipewire-pulseaudio \
      alsa-utils pavucontrol pkgconf-pkg-config \
-     texlive-scheme-full libreoffice enchant2-devel hunspell hunspell-en-US
+     texlive-scheme-full libreoffice enchant2-devel hunspell hunspell-en-US \
+     zeal
 #+end_src
 
 * Pipewire
@@ -249,7 +250,8 @@ systemctl --user enable --now emacs
 
 * Additional GUI apps from Fedora/RPMFusion/COPR Repos
 #+begin_src sh
-sudo dnf5 install -y vim-X11 zathura zathura-pdf-mupdf zathura-djvu zathura-ps
+sudo dnf5 install -y vim-X11 zathura zathura-pdf-mupdf zathura-djvu zathura-ps \
+     imv
 #+end_src
 
 * TODO Zoom, Dropbox, ~texlab~, ~tree-sitter-latex~, ~julia-lsp~

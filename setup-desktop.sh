@@ -10,7 +10,7 @@ sudo dnf5 install -y \
      NetworkManager-wifi wpa_supplicant NetworkManager-bluetooth bluez \
      pipewire wireplumber pipewire-alsa pipewire-pulseaudio alsa-utils \
      texlive-scheme-full libreoffice enchant2-devel hunspell hunspell-en-US \
-     pkgconf-pkg-config adwaita-icon-theme adwaita-fonts-all liberation-fonts \
+     zeal pkgconf-pkg-config adwaita-icon-theme adwaita-fonts-all liberation-fonts \
      google-noto-sans-fonts google-noto-color-emoji-fonts
 
 sudo dnf5 upgrade --refresh
@@ -47,7 +47,7 @@ sudo dnf5 config-manager addrepo --from-repofile=https://brave-browser-rpm-relea
 sudo dnf5 install -y brave-browser
 
 sudo dnf5 install -y sway swaylock swayidle swaybg \
-     xdg-desktop-portal-wlr xdg-desktop-portal-gtk grim slurp \
+     xdg-desktop-portal-wlr xdg-desktop-portal-gtk grim slurp imv \
      network-manager-applet blueman \
      rofi kitty foot waybar mako kanshi nautilus fontawesome-fonts-all
 

@@ -362,6 +362,7 @@ select_arch_packages() {
         biber
         texlab
         pandoc-cli
+        zeal
         man-db
         man-pages
         texinfo
@@ -390,6 +391,7 @@ select_arch_packages() {
         slurp
         flameshot
         imagemagick
+        imv
 
         # Document viewer and format plugins
         zathura
