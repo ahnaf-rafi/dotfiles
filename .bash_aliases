@@ -40,6 +40,8 @@ fi
 if [ -x "$(command -v nvim)" ]; then
   alias vi='nvim'
   alias nv='nvim'
+  # Nvim with a separate config in ~/.config/nvim-claude.
+  alias nvc='NVIM_APPNAME=nvim-claude nvim'
 fi
 
 # Dropbox shortcuts.
