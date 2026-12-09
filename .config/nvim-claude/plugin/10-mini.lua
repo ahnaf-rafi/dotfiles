@@ -1,7 +1,18 @@
--- mini.nvim: one repo, many small modules. Git hunks (mini.diff) live in
--- plugin/git.lua and completion (mini.completion) in plugin/completion.lua.
+-- mini.nvim modules, each installed from its own standalone repo so only the
+-- modules in use are on disk. Git hunks (mini.diff, mini.git) are added in
+-- plugin/git.lua and completion (mini.completion) in plugin/35-completion.lua.
+-- To try another module, add its repo here and call its setup() below.
 
-Pack.add("https://github.com/nvim-mini/mini.nvim", function()
+Pack.add({
+  "https://github.com/nvim-mini/mini.icons",
+  "https://github.com/nvim-mini/mini.notify",
+  "https://github.com/nvim-mini/mini.statusline",
+  "https://github.com/nvim-mini/mini.ai",
+  "https://github.com/nvim-mini/mini.pairs",
+  "https://github.com/nvim-mini/mini.surround",
+  "https://github.com/nvim-mini/mini.files",
+  "https://github.com/nvim-mini/mini.clue",
+}, function()
   local keymap = vim.keymap.set
 
   -- Icons (also used by fzf-lua and the statusline).

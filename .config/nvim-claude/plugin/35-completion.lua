@@ -4,9 +4,8 @@
 -- (see after/ftplugin/tex.lua).
 --
 -- Keys: <C-n>/<C-p> move, <C-y> accept, <C-e> cancel; <C-Space> forces it.
--- mini.nvim is registered in plugin/10-mini.lua; this only adds the setup.
 
-Pack.add("https://github.com/nvim-mini/mini.nvim", function()
+Pack.add("https://github.com/nvim-mini/mini.completion", function()
   -- Defaults: LSP items via 'completefunc' (set in every buffer), so each
   -- buffer's 'omnifunc' stays free for the fallback (vimtex in TeX buffers).
   require("mini.completion").setup()

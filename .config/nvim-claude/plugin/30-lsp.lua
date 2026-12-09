@@ -6,16 +6,17 @@
 --   Julia         LanguageServer.jl      :LspInstallExtras
 --   Python        basedpyright + ruff    installed by mason.nvim on startup
 --   R             languageserver         :LspInstallExtras
+--   Lua           lua-language-server    installed by mason.nvim on startup
 --
 -- Neovim 0.12 already maps K (hover), grn (rename), gra (code action),
 -- grr (references), gri (implementation), grt (type definition),
 -- gO (document symbols) and <C-s> (signature help, insert mode).
 
-local servers = { "texlab", "julials", "basedpyright", "ruff", "r_language_server" }
+local servers = { "texlab", "julials", "basedpyright", "ruff", "r_language_server", "lua_ls" }
 
 -- mason.nvim installs these into stdpath("data")/mason/bin and puts that on
 -- PATH. Only tools that are awkward to get otherwise go here.
-local mason_tools = { "basedpyright", "ruff" }
+local mason_tools = { "basedpyright", "ruff", "lua-language-server" }
 
 Pack.add({
   "https://github.com/neovim/nvim-lspconfig",
@@ -53,6 +54,23 @@ Pack.add({
           -- basedpyright's default ("recommended") is very strict.
           typeCheckingMode = "standard",
         },
+      },
+    },
+  })
+
+  -- Lua, for editing this config. Knows the vim.* API through $VIMRUNTIME;
+  -- plugin sources are left out of the library to keep the server fast.
+  vim.lsp.config("lua_ls", {
+    settings = {
+      Lua = {
+        runtime = { version = "LuaJIT" },
+        workspace = {
+          library = { vim.env.VIMRUNTIME },
+          checkThirdParty = false,
+        },
+        -- `Pack` is the global defined in init.lua.
+        diagnostics = { globals = { "vim", "Pack" } },
+        telemetry = { enable = false },
       },
     },
   })

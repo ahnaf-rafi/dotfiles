@@ -50,6 +50,7 @@ disk until `:PackClean`.
 | Julia | LanguageServer.jl | `:LspInstallExtras` |
 | Python | basedpyright + ruff | mason.nvim, automatically |
 | R | languageserver | `:LspInstallExtras` |
+| Lua (this config) | lua-language-server | mason.nvim, automatically |
 
 ## Keys worth knowing
 

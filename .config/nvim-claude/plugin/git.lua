@@ -12,7 +12,8 @@ Pack.add({
   -- Maintained fork of sindrets/diffview.nvim (same module name).
   "https://github.com/dlyongemallo/diffview.nvim",
   "https://github.com/NeogitOrg/neogit",
-  "https://github.com/nvim-mini/mini.nvim",
+  "https://github.com/nvim-mini/mini.diff",
+  "https://github.com/nvim-mini/mini-git", -- (repo is "mini-git": a ".git" name breaks URLs)
 }, function()
   local keymap = vim.keymap.set
 
