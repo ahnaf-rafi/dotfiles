@@ -321,12 +321,27 @@ mode "resize" {
   bindsym Up resize shrink height 10px
   bindsym Right resize grow width 10px
 
+  # Jump to exact percentage widths (10% to 90%)
+  bindsym 1 resize set width 10 ppt
+  bindsym 2 resize set width 20 ppt
+  bindsym 3 resize set width 30 ppt
+  bindsym 4 resize set width 40 ppt
+  bindsym 5 resize set width 50 ppt
+  bindsym 6 resize set width 60 ppt
+  bindsym 7 resize set width 70 ppt
+  bindsym 8 resize set width 80 ppt
+  bindsym 9 resize set width 90 ppt
+
   # Return to default mode
   bindsym Return mode "default"
   bindsym Escape mode "default"
 }
 
 bindsym $mod+r mode "resize"
+
+bindsym $mod+Ctrl+r exec swaymsg resize set width $(rofi -dmenu -p "Width (ppt):") ppt
+# bindsym $mod+Ctrl+r exec sh -c 'cols=$(rofi -dmenu -p "Kitty Columns:"); [ -n "$cols" ] && kitty @ --to unix:@mykitty resize-os-window --action=os-panel --width=$cols --unit=cells'
+
 
 # Utilities:
 #

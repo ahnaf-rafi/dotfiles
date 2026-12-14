@@ -1,4 +1,3 @@
-local M = ...
-require(M .. ".options")
-require(M .. ".keybinds")
-require(M .. ".whitespace")
+require "base.options"
+require "base.keybinds"
+require "base.whitespace"

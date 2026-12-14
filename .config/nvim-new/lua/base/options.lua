@@ -1,66 +1,65 @@
-local opt = vim.opt
+local o = vim.o
 local g = vim.g
 
 -- Line numbers, make them relative.
-opt.number = true
-opt.relativenumber = true
+o.number = true
+o.relativenumber = true
 
 -- Adjust splitting behavior
-opt.splitbelow = true
-opt.splitright = true
+o.splitbelow = true
+o.splitright = true
 
 -- Set highlight on search
-opt.hlsearch = false
+o.hlsearch = false
 
 -- Case-insensitive searching UNLESS \C or capital in search
-opt.incsearch = true
-opt.ignorecase = true
-opt.smartcase = true
+o.incsearch = true
+o.ignorecase = true
+o.smartcase = true
 
 -- Tabs and indentation
-opt.cindent = false
-opt.autoindent = true
-opt.smartindent = true
-opt.tabstop = 2
-opt.softtabstop = 2
-opt.shiftwidth = 2
-opt.expandtab = true
+o.cindent = false
+o.autoindent = true
+o.smartindent = true
+o.tabstop = 2
+o.softtabstop = 2
+o.shiftwidth = 2
+o.expandtab = true
 
 -- Enable mouse mode
-opt.mouse = 'a'
+o.mouse = 'a'
 
 -- Sync clipboard between OS and Neovim. See `:help 'clipboard'`
-opt.clipboard = 'unnamedplus'
+o.clipboard = 'unnamedplus'
 
 -- Save undo history
-opt.undofile = true
+o.undofile = true
 
 -- Keep signcolumn on by default
-opt.signcolumn = 'yes'
+o.signcolumn = 'yes'
 
 -- Enable break indent
-opt.breakindent = true
+o.breakindent = true
 
 -- Break lines at
-opt.linebreak = true
+o.linebreak = true
 
 -- Column indicators
-opt.colorcolumn = '81,101,121'
+o.colorcolumn = '81,101,121'
 
 -- Highlight current line
-opt.cursorline = true
+o.cursorline = true
 
 -- Disable vim folds
-opt.foldenable = false
+o.foldenable = false
 
 -- Window borders
-opt.winborder = "rounded"
+o.winborder = "rounded"
 
 -- Completion options
 vim.cmd('set completeopt+=menuone,noselect,popup')
 
 -- Some globals
-g.python3_host_prog = '~/miniforge3/bin/python3'
 g.tex_flavor = 'latex'
 g.tex_comment_nospell = 1
 -- g.tex_nospell = 1
