@@ -54,3 +54,6 @@ keymap('n', '<leader>at', ':<c-u>vsp | term<cr>', keyopts)
 
 keyopts.desc = 'Terminal Current Window'
 keymap('n', '<leader>aT', ':<c-u>term<cr>', keyopts)
+
+-- w/e/b/ge and iw/aw treat `_` as whitespace (lua/subword.lua).
+require("subword").setup()

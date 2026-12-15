@@ -1,9 +1,9 @@
 -- Whitespace highlights
-local opt = vim.opt
+local o = vim.o
 -- Enable the list mode to show special characters.
-opt.list = true
+o.list = true
 -- Define the characters to use for specific whitespace types
-opt.listchars = {
+o.listchars = {
   -- Tabs shown as a double arrow followed by a dot.
   tab = '»·',
   -- Leading spaces shown as a middle dot.
