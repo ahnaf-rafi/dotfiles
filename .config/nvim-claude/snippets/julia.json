@@ -1,0 +1,76 @@
+{
+  "begin ... end": {
+    "prefix": "begin",
+    "body": [
+      "begin",
+      "    ${1:body}",
+      "end",
+      "$0"
+    ],
+    "description": "begin ... end"
+  },
+  "for ... end": {
+    "prefix": "for",
+    "body": [
+      "for ${1:i} ${2|=,in,∈|} ${3:1:n}",
+      "    ${4:body}",
+      "end",
+      "$0"
+    ],
+    "description": "for ... end"
+  },
+  "function(...) ... end": {
+    "prefix": "fun",
+    "body": [
+      "function ${1:fun}(${2:args})",
+      "    ${3:body}",
+      "end",
+      "$0"
+    ],
+    "description": "function(...) ... end"
+  },
+  "if ... end": {
+    "prefix": "if",
+    "body": [
+      "if ${1:cond}",
+      "    ${2:body}",
+      "end",
+      "$0"
+    ],
+    "description": "if ... end"
+  },
+  "if ... else ... end": {
+    "prefix": "ife",
+    "body": [
+      "if ${1:cond}",
+      "    ${2:true}",
+      "else",
+      "    ${3:false}",
+      "end",
+      "$0"
+    ],
+    "description": "if ... else ... end"
+  },
+  "try ... catch ... end": {
+    "prefix": "try",
+    "body": [
+      "try",
+      "    ${1:expr}",
+      "catch ${2:error}",
+      "    ${3:e_expr}",
+      "end",
+      "$0"
+    ],
+    "description": "try ... catch ... end"
+  },
+  "while ... end": {
+    "prefix": "while",
+    "body": [
+      "while ${1:cond}",
+      "    ${2:body}",
+      "end",
+      "$0"
+    ],
+    "description": "while ... end"
+  }
+}

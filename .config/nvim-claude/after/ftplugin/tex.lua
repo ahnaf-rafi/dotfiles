@@ -42,6 +42,9 @@ vim.keymap.set(
   "n", "<localleader>a", ":<c-u>update<cr>:VimtexCompileSS<cr>", opts
 )
 
+-- View the PDF / forward search in Zathura
+vim.keymap.set("n", "<localleader>v", "<cmd>VimtexView<cr>", opts)
+
 opts.expr = true
 vim.keymap.set("i", "(", smartpair("(", ")", { skip_before = "lr%s*$" }), opts)
 vim.keymap.set("i", "[", smartpair("[", "]", { skip_before = "lr%s*$" }), opts)

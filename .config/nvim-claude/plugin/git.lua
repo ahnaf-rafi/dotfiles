@@ -31,7 +31,14 @@ Pack.add({
   -- them, and `gh` is also a hunk text object, so `ghgh` stages the hunk
   -- under the cursor. [h ]h [H ]H jump between hunks.
   local MiniDiff = require "mini.diff"
-  MiniDiff.setup()
+  -- Gitsigns look: thin coloured bars in the sign column instead of
+  -- colouring the line numbers ('number' is the default when 'number' is on).
+  MiniDiff.setup {
+    view = {
+      style = "sign",
+      signs = { add = "▎", change = "▎", delete = "▁" },
+    },
+  }
   require("mini.git").setup()
 
   -- Keys carried over from the gitsigns setup.

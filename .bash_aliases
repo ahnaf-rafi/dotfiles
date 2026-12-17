@@ -42,6 +42,8 @@ if [ -x "$(command -v nvim)" ]; then
   alias nv='nvim'
   # Nvim with a separate config in ~/.config/nvim-claude.
   alias nvc='NVIM_APPNAME=nvim-claude nvim'
+  # Same, with nvim-tex instead of vimtex (~/.config/nvim-claude-tex).
+  alias nvt='NVIM_APPNAME=nvim-claude-tex nvim'
   alias nvn='NVIM_APPNAME=nvim-new nvim'
 fi
 

@@ -1,0 +1,56 @@
+{
+  "emacs-lisp block": {
+    "prefix": "el",
+    "body": [
+      "#+begin_src emacs-lisp",
+      "$0",
+      "#+end_src"
+    ],
+    "description": "emacs-lisp block"
+  },
+  "emacs-lisp block (elisp)": {
+    "prefix": "elisp",
+    "body": [
+      "#+begin_src emacs-lisp",
+      "$0",
+      "#+end_src"
+    ],
+    "description": "emacs-lisp block (elisp)"
+  },
+  "julia block": {
+    "prefix": "jl",
+    "body": [
+      "#+begin_src julia",
+      "$0",
+      "#+end_src"
+    ],
+    "description": "julia block"
+  },
+  "jupyter block": {
+    "prefix": "jupyter",
+    "body": [
+      "#+begin_src jupyter-${1|python,julia,r|}${2: :session $3}${4: :async yes}",
+      "$TM_SELECTED_TEXT$0",
+      "#+end_src"
+    ],
+    "description": "jupyter block"
+  },
+  "jupyter-python cell": {
+    "prefix": "cell",
+    "body": [
+      "#+begin_src jupyter-python :results silent",
+      "$0",
+      "#+end_src"
+    ],
+    "description": "jupyter-python cell"
+  },
+  "src block": {
+    "prefix": "src",
+    "body": [
+      "#+begin_src $1",
+      "$0",
+      "#+end_src"
+    ],
+    "description": "src block"
+  }
+}

@@ -60,8 +60,9 @@ Leader is `<Space>`, local leader is `<Space>m`.
 - LSP: `K` hover, `gd` definition, `grr` references, `grn`/`<leader>lr` rename, `gra`/`<leader>la` actions, `<leader>lf` format
 - Git: `<leader>gg` Neogit, `]c`/`[c` hunks, `<leader>gs`/`gr` stage/reset hunk, `<leader>gp` inline diff, `<leader>gb` blame
 - REPL (Julia/Python/R): `<localleader>r` open, `l` line, `p` paragraph, `c` cell (`# %%`), `s` motion/selection
-- TeX: vimtex's `<localleader>l*` maps, `<localleader>a` compile once, `<CR>` context menu, `<localleader>K` package docs
+- TeX: vimtex's `<localleader>l*` maps, `<localleader>a` compile once, `<localleader>v` view, `<CR>` context menu, `<localleader>K` package docs
 - Files: `-` mini.files; `<leader>tt` toggle tree-sitter highlighting
+- Snippets (mini.snippets, `snippets/*.json`): `<Tab>` expands an exact prefix, else jumps to the next tabstop, else is a normal `<Tab>`; `<S-Tab>` previous tabstop; `<C-j>` expand with a fuzzy picker, `<C-c>` stop; `<C-j>` on a selection cuts it, then type a prefix and `<Tab>` to wrap it
 
 ## TeX viewer
 

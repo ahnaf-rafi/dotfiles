@@ -1,0 +1,16 @@
+{
+  "frac": {
+    "prefix": "fr",
+    "body": [
+      "frac(${1:$TM_SELECTED_TEXT}, $2) $0"
+    ],
+    "description": "frac"
+  },
+  "overline": {
+    "prefix": "ovl",
+    "body": [
+      "overline($TM_SELECTED_TEXT$1) $0"
+    ],
+    "description": "overline"
+  }
+}
