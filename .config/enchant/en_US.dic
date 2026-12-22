@@ -96,3 +96,8 @@ differencing
 measurability
 Chiang
 Lipschitz
+subgraph
+invariance
+orthonormal
+unsmoothed
+diffeomorphism
