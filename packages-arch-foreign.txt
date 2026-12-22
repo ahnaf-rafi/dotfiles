@@ -1,0 +1,10 @@
+chatgpt-desktop
+claude-code
+claude-desktop
+dropbox
+google-chrome
+nautilus-dropbox
+paru
+paru-debug
+ttf-juliamono
+zoom
