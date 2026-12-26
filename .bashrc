@@ -58,3 +58,5 @@ esac
 [ -f "${HOME}/.julia/juliaup/completions/bash.sh" ] && source "${HOME}/.julia/juliaup/completions/bash.sh"
 
 # <<< juliaup initialize <<<
+
+. "$HOME/.local/share/../bin/env"

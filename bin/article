@@ -1,0 +1,15 @@
+#!/bin/sh
+
+if [ "$#" -lt 1 ] || [ "$#" -gt 2 ] || [ -z "$1" ] || [ "${1#-}" != "$1" ]; then
+  printf 'Usage: %s URL [output-file]\n' "${0##*/}" >&2
+  exit 2
+fi
+
+if [ "$#" -eq 2 ]; then
+  exec lynx -dump -nolist "$1" > "$2"
+elif [ -t 1 ]; then
+  set -f
+  lynx -dump -nolist "$1" | ${PAGER:-less}
+else
+  exec lynx -dump -nolist "$1"
+fi
