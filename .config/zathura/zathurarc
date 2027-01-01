@@ -21,3 +21,6 @@ set zoom-step 2
 
 # Copy file path to clipboard.
 map <C-o> feedkeys ":exec sh -c \"echo -n $FILE | mycp\"<Return>"
+
+# Don't raise after SyncTeX forward search.
+set dbus-raise-window false
