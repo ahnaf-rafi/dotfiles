@@ -253,6 +253,7 @@
                      ("remark"        current-indentation)
                      ("rem"           current-indentation)
                      ("example"       current-indentation)
+                     ("example*"      current-indentation)
                      ("eg"            current-indentation)
                      ("proof"         current-indentation)
                      ("problem"       current-indentation)
